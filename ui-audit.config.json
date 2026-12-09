@@ -1,0 +1,16 @@
+{
+  "baseUrl": "http://127.0.0.1:8123",
+  "routes": ["/index.html"],
+  "devices": ["iPhone SE (3rd gen)", "iPhone 15 Pro Max"],
+  "desktop": { "width": 1920, "height": 1080 },
+  "browser": "webkit",
+  "outDir": "ui-audit",
+  "storageState": "ui-audit/auth.json",
+  "waitUntil": "load",
+  "settleMs": 90000,
+  "ignoreSelectors": ["[data-ui-ignore]"],
+  "spacingScale": [0, 1, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 24, 28, 32, 36, 40, 48, 56, 64, 72, 80, 96, 112, 128],
+  "minTapTarget": 44,
+  "minContrast": 4.5,
+  "maxFontSizes": 8
+}
