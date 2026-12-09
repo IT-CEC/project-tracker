@@ -2963,17 +2963,17 @@ body.ro #brTableView [contenteditable]{pointer-events:none;opacity:.72}
 
 <style id="resetConfirmCss">
 #erpAsk,#resetConfirm,#importConfirm{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.42);opacity:0;pointer-events:none;transition:opacity .2s;padding:20px}
-#erpAsk,#resetConfirm.open,#importConfirm.open{opacity:1;pointer-events:auto}
-#erpAsk,#resetConfirm .rcm-card,#importConfirm .rcm-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);width:min(440px,94vw);padding:26px 26px 20px;transform:scale(.96);transition:transform .2s}
-#erpAsk,#resetConfirm.open .rcm-card,#importConfirm.open .rcm-card{transform:none}
-#erpAsk,#resetConfirm .rcm-ic,#importConfirm .rcm-ic{width:46px;height:46px;border-radius:50%;background:rgba(255,59,48,.12);color:#ff3b30;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px}
-#erpAsk,#resetConfirm h3,#importConfirm h3{font-size:18px;font-weight:700;color:var(--ink);margin-bottom:8px}
-#erpAsk,#resetConfirm p,#importConfirm p{font-size:13px;line-height:1.6;color:var(--ink2);margin-bottom:12px}
-#erpAsk,#resetConfirm .rcm-hint,#importConfirm .rcm-hint{font-size:13px;color:var(--ink2);margin-bottom:8px}
-#erpAsk,#resetConfirm .rcm-hint b,#importConfirm .rcm-hint b{color:#ff3b30}
-#erpAsk,#resetConfirm #rcmInput,#importConfirm #impInput{width:100%;font-size:13px;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--ink);margin-bottom:16px;font-family:inherit}
-#erpAsk,#resetConfirm #rcmInput:focus,#importConfirm #impInput:focus{outline:none;border-color:#ff3b30;box-shadow:0 0 0 3px rgba(255,59,48,.15)}
-#erpAsk,#resetConfirm .rcm-act,#importConfirm .rcm-act{display:flex;gap:10px;justify-content:flex-end}
+#erpAsk.open,#resetConfirm.open,#importConfirm.open{opacity:1;pointer-events:auto}
+#erpAsk .rcm-card,#resetConfirm .rcm-card,#importConfirm .rcm-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);width:min(440px,94vw);padding:26px 26px 20px;transform:scale(.96);transition:transform .2s}
+#erpAsk.open .rcm-card,#resetConfirm.open .rcm-card,#importConfirm.open .rcm-card{transform:none}
+#erpAsk .rcm-ic,#resetConfirm .rcm-ic,#importConfirm .rcm-ic{width:46px;height:46px;border-radius:50%;background:rgba(255,59,48,.12);color:#ff3b30;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:14px}
+#erpAsk h3,#resetConfirm h3,#importConfirm h3{font-size:18px;font-weight:700;color:var(--ink);margin-bottom:8px}
+#erpAsk p,#resetConfirm p,#importConfirm p{font-size:13px;line-height:1.6;color:var(--ink2);margin-bottom:12px}
+#erpAsk .rcm-hint,#resetConfirm .rcm-hint,#importConfirm .rcm-hint{font-size:13px;color:var(--ink2);margin-bottom:8px}
+#erpAsk .rcm-hint b,#resetConfirm .rcm-hint b,#importConfirm .rcm-hint b{color:#ff3b30}
+#resetConfirm #rcmInput,#importConfirm #impInput{width:100%;font-size:13px;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--ink);margin-bottom:16px;font-family:inherit}
+#resetConfirm #rcmInput:focus,#importConfirm #impInput:focus{outline:none;border-color:#ff3b30;box-shadow:0 0 0 3px rgba(255,59,48,.15)}
+#erpAsk .rcm-act,#resetConfirm .rcm-act,#importConfirm .rcm-act{display:flex;gap:10px;justify-content:flex-end}
 #importConfirm .impopt{display:flex;gap:10px;align-items:flex-start;padding:12px 13px;border:1px solid var(--line);border-radius:12px;margin-bottom:9px;cursor:pointer;transition:border-color .15s,background .15s}
 #importConfirm .impopt:hover{background:var(--hover)}
 #importConfirm .impopt.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 6%,transparent)}
@@ -2983,8 +2983,8 @@ body.ro #brTableView [contenteditable]{pointer-events:none;opacity:.72}
 #importConfirm .impopt span{font-size:12px;line-height:1.5;color:var(--ink2)}
 #importConfirm .impwrap{display:none}
 #importConfirm .impwrap.on{display:block}
-#erpAsk,#resetConfirm #rcmGo{background:#ff3b30;color:#fff}
-#erpAsk,#resetConfirm #rcmGo:disabled{opacity:.4;cursor:not-allowed}
+#resetConfirm #rcmGo{background:#ff3b30;color:#fff}
+#resetConfirm #rcmGo:disabled{opacity:.4;cursor:not-allowed}
 #impGo{background:var(--accent);color:#fff}
 #impGo.danger{background:#ff3b30}
 #impGo:disabled{opacity:.4;cursor:not-allowed}
@@ -3160,7 +3160,7 @@ body.ro .gpadd,body.ro .gpx{display:none}
 /* ── จาก wt/c ── */
 /* ───────── กล่อง "กรอก/นำเข้าตัวเลขรายสัปดาห์" — openProgEntry() ─────────
    ทางเข้าข้อมูลทางเดียวของหน้าภาพรวมแผนงานโครงการกับทะเบียน Gaps
-   เข้าชุดกับ #erpAsk,#resetConfirm / #importConfirm ข้างบน (การ์ดกลางจอ ฉากหลังมืด)
+   เข้าชุดกับ #erpAsk / #resetConfirm / #importConfirm ข้างบน (การ์ดกลางจอ ฉากหลังมืด)
    ต่างกันแค่กว้างกว่าเพราะมีตารางรายเฟส และตัวการ์ดเลื่อนในตัวเองได้
    สีทุกจุดมาจากตัวแปรเดิม ธีมมืดจึงถูกเองโดยไม่ต้องเขียนกฎ dark ซ้ำ
    โปร่งใสของเฉดใช้ color-mix บนตัวแปร ไม่ใส่ค่า rgb ดิบลงไปใหม่ */
@@ -7528,7 +7528,8 @@ function erpConfirm(o){
     b.style.display=o.body?'':'none';
     no.textContent=o.cancel||L('ยกเลิก','Cancel');
     go.textContent=o.go||L('ดำเนินการ','Continue');
-    go.className='btn'+(o.danger===false?'':' btn-dgr');
+    /* danger:false = ยืนยันธรรมดา ใช้ปุ่มหลักสี accent; ถ้าใส่ 'btn' เปล่าเบราว์เซอร์จะวาดปุ่มเทา ดูเหมือนกดไม่ได้ */
+    go.className='btn'+(o.danger===false?' btn-pri':' btn-dgr');
     var closed=false;
     function done(v){
       if(closed)return;closed=true;

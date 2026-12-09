@@ -21,3 +21,6 @@ undefined/
 
 # ไฟล์อ้างอิงที่วางไว้ทำงาน ไม่ใช่ส่วนของแอป
 23.png
+
+# ผลตรวจ UI จาก ui-check (ภาพ + storageState ที่มี token ล็อกอิน) — ห้าม commit
+ui-audit/
